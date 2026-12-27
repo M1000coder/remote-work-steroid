@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Commute hours saved",
+  "unit": "h/week",
+  "fields": [
+   {
+    "label": "Days at home per week",
+    "default": 3.0
+   },
+   {
+    "label": "Round trip (minutes)",
+    "default": 70.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Commute money saved",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Days at home per month",
+    "default": 13.0
+   },
+   {
+    "label": "Commute cost per day (\u20ac)",
+    "default": 9.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Deep focus hours",
+  "unit": "h/week",
+  "fields": [
+   {
+    "label": "Focus blocks per day",
+    "default": 3.0
+   },
+   {
+    "label": "Block length (minutes)",
+    "default": 50.0
+   },
+   {
+    "label": "Days per week",
+    "default": 5.0
+   }
+  ],
+  "expr": "a*b*c/60"
+ },
+ {
+  "name": "Meeting load share",
+  "unit": "% of week",
+  "fields": [
+   {
+    "label": "Meeting hours",
+    "default": 12.0
+   },
+   {
+    "label": "Work hours",
+    "default": 37.5
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Home office energy cost",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Setup power (W)",
+    "default": 180.0
+   },
+   {
+    "label": "Hours per day",
+    "default": 8.0
+   },
+   {
+    "label": "Days per month",
+    "default": 22.0
+   },
+   {
+    "label": "Price (\u20ac/kWh)",
+    "default": 0.25
+   }
+  ],
+  "expr": "a/1000*b*c*d"
+ },
+ {
+  "name": "Break minutes per day",
+  "unit": "min/day",
+  "fields": [
+   {
+    "label": "Work minutes",
+    "default": 450.0
+   },
+   {
+    "label": "Break every (minutes)",
+    "default": 50.0
+   },
+   {
+    "label": "Break length (minutes)",
+    "default": 5.0
+   }
+  ],
+  "expr": "a/b*c"
+ },
+ {
+  "name": "Timezone overlap",
+  "unit": "h/day",
+  "fields": [
+   {
+    "label": "Workday length (h)",
+    "default": 8.0
+   },
+   {
+    "label": "Timezone difference (h)",
+    "default": 5.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Message handling time",
+  "unit": "min/day",
+  "fields": [
+   {
+    "label": "Messages per day",
+    "default": 28.0
+   },
+   {
+    "label": "Minutes each",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Coworking cost per used day",
+  "unit": "\u20ac/day",
+  "fields": [
+   {
+    "label": "Monthly pass (\u20ac)",
+    "default": 180.0
+   },
+   {
+    "label": "Days used",
+    "default": 9.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Internet bandwidth needed",
+  "unit": "Mbps",
+  "fields": [
+   {
+    "label": "Simultaneous calls",
+    "default": 3.0
+   },
+   {
+    "label": "Mbps per call",
+    "default": 8.0
+   },
+   {
+    "label": "Buffer (%)",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b*(1+c/100)"
+ },
+ {
+  "name": "Office rent share per workday",
+  "unit": "\u20ac/workday",
+  "fields": [
+   {
+    "label": "Rent (\u20ac/month)",
+    "default": 950.0
+   },
+   {
+    "label": "Office share (%)",
+    "default": 15.0
+   },
+   {
+    "label": "Workdays per month",
+    "default": 22.0
+   }
+  ],
+  "expr": "a*b/100/c"
+ },
+ {
+  "name": "Commute CO2 avoided",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Round trip (km)",
+    "default": 24.0
+   },
+   {
+    "label": "Days at home per year",
+    "default": 140.0
+   },
+   {
+    "label": "Car factor (kg/km)",
+    "default": 0.19
+   }
+  ],
+  "expr": "a*b*c"
+ }
+]
